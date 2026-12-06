@@ -10,7 +10,7 @@
 
 ## Links
 * **Repositorio GitHub:** [https://github.com/FABIANMEGA/proyecto_2026_equipo_novatech](https://github.com/FABIANMEGA/proyecto_2026_equipo_novatech)
-* **Tablero Trello:** [https://trello.com/b/novatech2026/proyecto-2026-equipo-novatech](https://trello.com/b/novatech2026/proyecto-2026-equipo-novatech) *(Reemplazar con el enlace público de su tablero Trello)*
+* **Tablero Trello:** [[https://trello.com/b/novatech2026/proyecto-2026-equipo-novatech](https://trello.com/b/novatech2026/proyecto-2026-equipo-novatech) *(Reemplazar con el enlace público de su tablero Trello)*](https://trello.com/b/0VdVBO89/%F0%9F%9A%80-proyecto-novatech-2026)
 * **Acta de Constitución:** [Ver Acta de Constitución del Equipo](./docs/Acta_de_Constitucion_Equipo.docx)
 
 ---

@@ -13,3 +13,5 @@
 - **Karla Daniela Estudillo Lopez** (`202410912`) — Scrum Master (SM)
 - **Francisco Emmanuel Estrada Juarez** (`202411045`) — Developer (Backend)
 - **Berenice Sanchez Jimenez** (`202411189`) — Developer (Frontend / QA)
+- 
+Validado por Karla Daniela Estudillo Lopez - Scrum Master

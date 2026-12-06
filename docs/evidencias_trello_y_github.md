@@ -15,3 +15,4 @@
 - **Berenice Sanchez Jimenez** (`202411189`) — Developer (Frontend / QA)
 - 
 Validado por Karla Daniela Estudillo Lopez - Scrum Master
+Validado por Francisco Emmanuel Estrada Juarez - Developer
